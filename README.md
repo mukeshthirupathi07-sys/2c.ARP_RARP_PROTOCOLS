@@ -75,11 +75,11 @@ s.send(mac.encode())
 ip = s.recv(1024).decode()
 print("IP Address:", ip)
 s.close()
-```
+
 ```
 SERVER
 ```
-```
+
 import socket
 s = socket.socket()
 s.bind(('localhost', 12346))
@@ -98,7 +98,6 @@ print("MAC Address:", mac)
 print("IP Address:", ip)
 c.close()
 s.close()
-```
 ```
 OUPUT -RARP
 ```
