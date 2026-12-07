@@ -135,9 +135,11 @@ s.close()
 <img width="1920" height="1080" alt="717635469-7bdc6120-c082-417a-bc76-1d66fa4386e1" src="https://github.com/user-attachments/assets/3588d1bc-2f00-4fb8-b2d6-ed510d075b04" />
 ```
 ```
+```
+```
 <img width="1920" height="1080" alt="717636653-d07eb735-72c1-4243-a8ed-0c05832aec77" src="https://github.com/user-attachments/assets/57226ba4-1313-47c3-9391-9d9cfcd06373" />
 ```
-
+```
 ## RESULT
 Thus, the python program for simulating ARP protocols using TCP was successfully 
 executed.
