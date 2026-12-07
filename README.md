@@ -64,8 +64,8 @@ s.close()
 ```
 ##PROGRAM
 ```
-CLIENT
 ```
+CLIENT
 ```
 import socket
 s = socket.socket()
@@ -76,9 +76,8 @@ ip = s.recv(1024).decode()
 print("IP Address:", ip)
 s.close()
 ```
-```
 SERVER
-
+```
 import socket
 s = socket.socket()
 s.bind(('localhost', 12346))
