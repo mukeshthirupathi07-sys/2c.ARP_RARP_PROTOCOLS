@@ -132,10 +132,11 @@ s.close()
 ## OUPUT -RARP
 ```
 ```
-<img width="1920" height="1080" alt="717635469-7bdc6120-c082-417a-bc76-1d66fa4386e1" src="https://github.com/user-attachments/assets/9c1d5ae7-5941-466f-b53e-50506e91d5b7" />
-
-<img width="1920" height="1080" alt="717636653-d07eb735-72c1-4243-a8ed-0c05832aec77" src="https://github.com/user-attachments/assets/c156eb8e-2054-4105-9c00-62a204bef421" />
-
+<img width="1920" height="1080" alt="717635469-7bdc6120-c082-417a-bc76-1d66fa4386e1" src="https://github.com/user-attachments/assets/3588d1bc-2f00-4fb8-b2d6-ed510d075b04" />
+```
+```
+<img width="1920" height="1080" alt="717636653-d07eb735-72c1-4243-a8ed-0c05832aec77" src="https://github.com/user-attachments/assets/57226ba4-1313-47c3-9391-9d9cfcd06373" />
+```
 
 ## RESULT
 Thus, the python program for simulating ARP protocols using TCP was successfully 
