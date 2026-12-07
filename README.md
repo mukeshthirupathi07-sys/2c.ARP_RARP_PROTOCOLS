@@ -76,9 +76,7 @@ ip = s.recv(1024).decode()
 print("IP Address:", ip)
 s.close()
 ```
-```
 SERVER
-```
 ```
 import socket
 s = socket.socket()
@@ -100,7 +98,6 @@ c.close()
 s.close()
 ```
 OUPUT -RARP
-```
 ```
 <img width="1468" height="148" alt="713056736-a1ca0365-9086-425c-95e3-6c1ed5de49d1" src="https://github.com/user-attachments/assets/130fa6ea-b73e-4a75-8cc8-98d6cc6d1b20" />
 ```
